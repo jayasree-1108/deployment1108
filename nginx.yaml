@@ -5,4 +5,6 @@ metadata:
 spec:
   containers:
     - name: python-container #create a container
-      image: jayasreeprav12/flask-web-app:1.0 #create a image 
+      image: jayasreeprav12/flask-web-app:1.0 #create a image
+      ports:
+        - containerPort: 5000
