@@ -1,9 +1,8 @@
 apiVersion: v1 
 kind: Pod  #create a pod 
 metadata:
-  name: another-nginx-pod
-  namespace: dev
+  name: python-pod
 spec:
   containers:
-    - name: another-nginx-container #create a container
-      image: nginx:latest #create a image 
+    - name: python-container #create a container
+      image: jayasreeprav12/flask-web-app:1.0 #create a image 
